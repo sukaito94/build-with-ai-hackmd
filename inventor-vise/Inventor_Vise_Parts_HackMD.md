@@ -7,6 +7,8 @@ tags: Inventor, iLogic, 虎鉗, GDGoC NCU
 
 GDG on Campus NCU｜Autodesk Inventor 2026
 
+📑 [課堂簡報｜Inventor 第二堂：組合件與工程圖操作](https://docs.google.com/presentation/d/1JdLTuCMANMKLLgRmBvTB4FDBCFaS7dSf/edit?usp=sharing&ouid=103575682035785326595&rtpof=true&sd=true)
+
 每個部件各有一段完整、可獨立執行的程式。複製所需部件的整段程式碼，即可在空白零件中建立草圖與實體特徵，再由課堂手動組裝。
 
 本頁包含六個主要零件與兩種沉頭螺絲；所有規則均只處理單一零件，不建立組合件、不放置元件，也不建立組合約束。
